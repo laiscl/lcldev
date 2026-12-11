@@ -29,3 +29,12 @@ html{overflow-x:clip}
 @media(max-width:850px){.concept-grid{grid-template-columns:1fr 1fr}.demo-hero{gap:30px}.demo-hero .preview{height:360px}.demo-hero .clinic-content,.demo-hero .livna-content{margin-top:50px}}
 @media(max-width:600px){.concept-intro{display:block;margin-top:70px}.concept-intro>p{margin-top:15px}.concept-grid,.demo-hero,.demo-context,.metric-grid,.demo-options{grid-template-columns:1fr}.concept-grid{gap:35px}.demo-top{align-items:center}.demo-top span{font-size:8px}.demo-hero{padding:65px 0 80px}.demo-hero .preview{height:330px}.demo-interaction,.demo-context{padding:65px 0}.demo-section-heading{align-items:start;flex-direction:column}.demo-context{gap:15px}.demo-options button{min-height:80px}}
 @media(prefers-reduced-motion:reduce){.concept-card:hover .preview,.concept-card:focus-visible .preview{transform:none}}
+
+/* A more comfortable type scale across the portfolio and project demos. */
+.hero h1{font-size:clamp(2.4rem,5vw,4.5rem);line-height:1.04}
+.section-head h2,.about-grid h2{font-size:clamp(2.2rem,4.5vw,4rem);line-height:1.08}
+.contact h2{font-size:clamp(2.8rem,6.5vw,5.5rem);line-height:1}
+.about-copy{font-size:clamp(1.05rem,1.5vw,1.3rem)}
+.demo-hero h1{font-size:clamp(2.5rem,5vw,4.8rem);line-height:1.04}
+.demo-interaction h2,.demo-context h2{font-size:clamp(2rem,4vw,3.5rem)}
+@media(max-width:700px){.hero h1{font-size:clamp(2.3rem,9vw,3.3rem)}.section-head h2,.about-grid h2{font-size:clamp(2.1rem,8vw,3rem)}.contact h2{font-size:clamp(2.7rem,10vw,4rem)}}

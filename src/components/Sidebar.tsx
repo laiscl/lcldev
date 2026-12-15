@@ -93,6 +93,14 @@ const Sidebar = ({ name, role, email, phone, location, avatarUrl }: SidebarProps
         <FileDown className="w-4 h-4" />
         Download CV (PDF)
       </a>
+      <a
+        href={`${import.meta.env.BASE_URL}CV%20-%20LCL%20(English).pdf`}
+        download="CV - LCL (English).pdf"
+        className="flex items-center justify-center gap-2 w-full px-4 py-3 mb-6 -mt-3 bg-primary/10 text-primary rounded-xl font-medium hover:bg-primary/20 transition-colors"
+      >
+        <FileDown className="w-4 h-4" />
+        Download CV (English)
+      </a>
 
       {/* Social Links */}
       <div className="flex justify-center gap-3">

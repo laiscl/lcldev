@@ -88,7 +88,7 @@ const ResumeSection = () => {
           ],
         },
         {
-          period: "Jan/2013 - Jun/2024",
+          period: "Jan/2012 - Jun/2024",
           title: "Especialista em Beneficios Corporativos (Saude e Vida)",
           company: "Toledo Corretora de Seguros LTDA",
           responsibilities: [
@@ -185,7 +185,7 @@ const ResumeSection = () => {
           ],
         },
         {
-          period: "Jan/2013 - Jun/2024",
+          period: "Jan/2012 - Jun/2024",
           title: "Corporate Benefits Specialist (Health and Life)",
           company: "Toledo Corretora de Seguros LTDA",
           responsibilities: [
@@ -282,7 +282,7 @@ const ResumeSection = () => {
           ],
         },
         {
-          period: "Ene/2013 - Jun/2024",
+          period: "Ene/2012 - Jun/2024",
           title: "Especialista en Beneficios Corporativos (Salud y Vida)",
           company: "Toledo Corretora de Seguros LTDA",
           responsibilities: [
@@ -379,7 +379,7 @@ const ResumeSection = () => {
           ],
         },
         {
-          period: "Jan/2013 - Jun/2024",
+          period: "Jan/2012 - Jun/2024",
           title: "法人福利厚生スペシャリスト（医療・生命）",
           company: "Toledo Corretora de Seguros LTDA",
           responsibilities: [

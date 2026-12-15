@@ -88,7 +88,7 @@ const ResumeSection = () => {
           ],
         },
         {
-          period: "Jan/2013 - Jun/2024",
+          period: "Jan/2012 - Jun/2024",
           title: "Especialista em Beneficios Corporativos (Saude e Vida)",
           company: "Toledo Corretora de Seguros LTDA",
           responsibilities: [
@@ -117,7 +117,7 @@ const ResumeSection = () => {
       ],
       education: [
         {
-          period: "2014 - 2018",
+          period: "2021 - 2025",
           title: "Bacharel em Sistemas de Informacao",
           institution: "Universidade Santa Cecilia",
           description: "Formacao voltada para tecnologia, desenvolvimento de software e gestao de sistemas de informacao.",
@@ -185,7 +185,7 @@ const ResumeSection = () => {
           ],
         },
         {
-          period: "Jan/2013 - Jun/2024",
+          period: "Jan/2012 - Jun/2024",
           title: "Corporate Benefits Specialist (Health and Life)",
           company: "Toledo Corretora de Seguros LTDA",
           responsibilities: [
@@ -214,7 +214,7 @@ const ResumeSection = () => {
       ],
       education: [
         {
-          period: "2014 - 2018",
+          period: "2021 - 2025",
           title: "Bachelor in Information Systems",
           institution: "Universidade Santa Cecilia",
           description: "Education focused on technology, software development, and information systems management.",
@@ -282,7 +282,7 @@ const ResumeSection = () => {
           ],
         },
         {
-          period: "Ene/2013 - Jun/2024",
+          period: "Ene/2012 - Jun/2024",
           title: "Especialista en Beneficios Corporativos (Salud y Vida)",
           company: "Toledo Corretora de Seguros LTDA",
           responsibilities: [
@@ -311,7 +311,7 @@ const ResumeSection = () => {
       ],
       education: [
         {
-          period: "2014 - 2018",
+          period: "2021 - 2025",
           title: "Licenciatura en Sistemas de Informacion",
           institution: "Universidade Santa Cecilia",
           description: "Formacion orientada a tecnologia, desarrollo de software y gestion de sistemas de informacion.",
@@ -379,7 +379,7 @@ const ResumeSection = () => {
           ],
         },
         {
-          period: "Jan/2013 - Jun/2024",
+          period: "Jan/2012 - Jun/2024",
           title: "法人福利厚生スペシャリスト（医療・生命）",
           company: "Toledo Corretora de Seguros LTDA",
           responsibilities: [
@@ -408,7 +408,7 @@ const ResumeSection = () => {
       ],
       education: [
         {
-          period: "2014 - 2018",
+          period: "2021 - 2025",
           title: "情報システム学 学士",
           institution: "Universidade Santa Cecilia",
           description: "テクノロジー、ソフトウェア開発、情報システム管理を中心とした教育課程。",

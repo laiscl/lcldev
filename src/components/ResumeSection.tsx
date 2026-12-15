@@ -117,7 +117,7 @@ const ResumeSection = () => {
       ],
       education: [
         {
-          period: "2014 - 2018",
+          period: "2021 - 2025",
           title: "Bacharel em Sistemas de Informacao",
           institution: "Universidade Santa Cecilia",
           description: "Formacao voltada para tecnologia, desenvolvimento de software e gestao de sistemas de informacao.",
@@ -214,7 +214,7 @@ const ResumeSection = () => {
       ],
       education: [
         {
-          period: "2014 - 2018",
+          period: "2021 - 2025",
           title: "Bachelor in Information Systems",
           institution: "Universidade Santa Cecilia",
           description: "Education focused on technology, software development, and information systems management.",
@@ -311,7 +311,7 @@ const ResumeSection = () => {
       ],
       education: [
         {
-          period: "2014 - 2018",
+          period: "2021 - 2025",
           title: "Licenciatura en Sistemas de Informacion",
           institution: "Universidade Santa Cecilia",
           description: "Formacion orientada a tecnologia, desarrollo de software y gestion de sistemas de informacion.",
@@ -408,7 +408,7 @@ const ResumeSection = () => {
       ],
       education: [
         {
-          period: "2014 - 2018",
+          period: "2021 - 2025",
           title: "情報システム学 学士",
           institution: "Universidade Santa Cecilia",
           description: "テクノロジー、ソフトウェア開発、情報システム管理を中心とした教育課程。",
